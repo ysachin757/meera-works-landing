@@ -1,0 +1,40 @@
+Viewport,Width,Test,Result,Notes
+Mobile,390px,Logo visible in header,PASS,Green M icon + Meera Works text top-left
+Mobile,390px,Hamburger icon visible top-right,PASS,Three horizontal lines
+Mobile,390px,Desktop nav links hidden,PASS,Home/Features/About not visible
+Mobile,390px,Hamburger opens nav drawer,PASS,Dropdown shows Home Features About
+Mobile,390px,Hamburger closes nav drawer,PASS,Second tap closes drawer
+Mobile,390px,Escape key closes nav drawer,PASS,Focus returns to hamburger button
+Mobile,390px,Eyebrow text visible in green,PASS,WORK SMARTER TOGETHER
+Mobile,390px,H1 headline visible at 36px,PASS,Make everyday work feel simpler.
+Mobile,390px,Description text visible in muted grey,PASS,
+Mobile,390px,Explore features button visible,PASS,Green filled button
+Mobile,390px,How it works link visible,PASS,Green text link beside button
+Mobile,390px,Dashboard image visible below text,PASS,Image stacks below CTAs on mobile
+Mobile,390px,Feature cards stack 1 per row,PASS,Full width cards vertically stacked
+Mobile,390px,Footer dark with white text left-aligned,PASS,Meera Works · Work with clarity.
+Mobile,390px,Explore features scrolls to features section,PASS,Smooth scroll
+Mobile,390px,How it works scrolls to footer,PASS,Smooth scroll
+Tablet,768px,Feature cards show 2 per row,PASS,md:grid-cols-2 breakpoint
+Tablet,768px,All hero content visible,PASS,
+Tablet,768px,Hamburger still shown at tablet,PASS,Desktop nav only at 1024px+
+Tablet,768px,Footer visible,PASS,
+Desktop,1024px,Desktop nav links visible (Home Features About),PASS,Top right of header
+Desktop,1024px,No hamburger visible,PASS,Hidden via lg:hidden
+Desktop,1024px,Hero shows 2 columns,PASS,Text left dashboard right
+Desktop,1024px,Feature cards show 3 per row,PASS,lg:grid-cols-3 breakpoint
+Desktop,1024px,Logo and nav in same header row,PASS,
+Desktop,1440px,Content centred with max-width 1200px,PASS,mx-auto max-w-[1200px]
+Desktop,1440px,Full page renders correctly,PASS,
+Desktop,1440px,Footer text left-aligned,PASS,Matches design spec x=120
+Accessibility,All,Tab key shows focus outline on all links,PASS,Green outline focus-visible
+Accessibility,All,Focus outline is green brand-green,PASS,#176B5B outline
+Accessibility,All,Escape key returns focus to hamburger,PASS,hamburgerRef.current.focus()
+Accessibility,All,Only one H1 on page,PASS,In Hero.jsx only
+Accessibility,All,Logo has alt text Meera Works,PASS,alt={brand}
+Accessibility,All,Dashboard image has alt text,PASS,alt=Meera Works dashboard preview
+Accessibility,All,Smooth scroll on anchor links,PASS,html scroll-behavior smooth
+Build,N/A,npm run build exits with 0 errors,PASS,Built in 3.74s
+Build,N/A,dist/ folder created with assets,PASS,index.html + CSS + JS chunks
+Build,N/A,No console errors in browser,PASS,
+Code Review,N/A,29/29 automated checks pass,PASS,All tokens correct no raw hex values

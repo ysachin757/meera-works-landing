@@ -1,0 +1,28 @@
+{
+  "brand": "Meera Works",
+  "eyebrow": "WORK SMARTER, TOGETHER",
+  "headline": "Make everyday work feel simpler.",
+  "description": "A practical workspace for small teams to plan tasks, share updates and keep projects moving.",
+  "cta": "Explore features",
+  "secondary": "How it works",
+  "featureHeading": "Built for the way small teams work",
+  "features": [
+    {
+      "number": "01",
+      "title": "Plan clearly",
+      "description": "Organize priorities in one shared workspace."
+    },
+    {
+      "number": "02",
+      "title": "Stay aligned",
+      "description": "Keep project updates easy to find."
+    },
+    {
+      "number": "03",
+      "title": "Work with focus",
+      "description": "Build a repeatable routine for everyday tasks."
+    }
+  ],
+  "footer": "Meera Works · Work with clarity.",
+  "nav": ["Home", "Features", "About"]
+}
