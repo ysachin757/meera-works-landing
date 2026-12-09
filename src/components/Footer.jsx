@@ -1,3 +1,7 @@
+// Footer — dark brand bar at the bottom of the page
+// Props: text (string) — tagline from content.json
+// id="about" is on <section> inside <footer>, not on <footer> itself,
+// so the About nav anchor and "How it works" CTA target a valid section landmark
 export default function Footer({ text }) {
   return (
     <footer className="bg-ink">

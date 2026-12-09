@@ -1,11 +1,17 @@
+// Header — sticky top navigation bar with responsive hamburger menu
+// Props: brand (string) = logo alt text, nav (string[]) = link labels from content.json
 import { useState, useRef } from 'react'
 
+// Maps each nav label to its page anchor — driven by content.json nav array
 const NAV_TARGETS = { Home: '#home', Features: '#features', About: '#about' }
 
 export default function Header({ brand, nav }) {
+  // Controls mobile drawer open/closed state
   const [isOpen, setIsOpen] = useState(false)
+  // Ref kept on hamburger so focus returns to it after Escape closes the drawer (WCAG 2.1)
   const hamburgerRef = useRef(null)
 
+  // WCAG keyboard requirement: Escape closes the mobile nav and returns focus to trigger
   function handleEscape(e) {
     if (e.key === 'Escape' && isOpen) {
       setIsOpen(false)

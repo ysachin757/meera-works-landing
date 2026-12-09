@@ -1,3 +1,6 @@
+// Hero — full-width landing section with two-column layout on desktop, stacked on mobile
+// Props: eyebrow, headline, description, cta, secondary — all sourced from content.json
+// Section id="home" is the anchor target for the logo link and Home nav item
 export default function Hero({ eyebrow, headline, description, cta, secondary }) {
   return (
     <section id="home" className="bg-page-bg py-16 md:py-24">
